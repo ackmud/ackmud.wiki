@@ -19,6 +19,7 @@ Currently on deck to be hashed out/prototyped:
 * Benefit to running on nodes "close" to you: lower ping, less lag
 * Benefit to running on nodes "far" from you: more spread out, harder to locate your central node(s)
 * Could shut down parts of the network by DoSing certain connections between nodes? (or hogging resources, etc.)
+* Do the parse LOCALLY on any custom async languages. Immediate feedback to the user about whether it's even valid code, then store the AST for async processing
 
 PVE vs. PVP: do we want these to be *more* similar, or *less* similar? (current state seems like a poor middle ground)
 
