@@ -20,6 +20,7 @@ Currently on deck to be hashed out/prototyped:
 * Benefit to running on nodes "far" from you: more spread out, harder to locate your central node(s)
 * Could shut down parts of the network by DoSing certain connections between nodes? (or hogging resources, etc.)
 
+PVE vs. PVP: do we want these to be *more* similar, or *less* similar? (current state seems like a poor middle ground)
 
 ## Accessibility
 Tess:
