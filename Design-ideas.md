@@ -15,3 +15,7 @@ Currently on deck to be hashed out/prototyped:
 * Servers with different sec levels?
 * "Router" servers and "endpoint" servers
 * Endpoints can be either players or NPCs, indistinguishable
+* Set up a network with an actual network topology
+* Benefit to running on nodes "close" to you: lower ping, less lag
+* Benefit to running on nodes "far" from you: more spread out, harder to locate your central node(s)
+* Could shut down parts of the network by DoSing certain connections between nodes? (or hogging resources, etc.)
