@@ -8,7 +8,8 @@ Currently on deck to be hashed out/prototyped:
 * Scripting system
 * Bladerunner-style distributed script execution system
 * Editable/corruptible logs
-* Some form of currency
+* Some form of currency/resources
+* Maybe think in terms of resources, and let currencies be an emergent thing?
 * Some form of items/upgrades (for servers?)
 * Encryption of network traffic?
 * Servers with different sec levels?
