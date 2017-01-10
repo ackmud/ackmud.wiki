@@ -19,3 +19,9 @@ Currently on deck to be hashed out/prototyped:
 * Benefit to running on nodes "close" to you: lower ping, less lag
 * Benefit to running on nodes "far" from you: more spread out, harder to locate your central node(s)
 * Could shut down parts of the network by DoSing certain connections between nodes? (or hogging resources, etc.)
+
+
+On Accessibility (Tess):
+> My suggestion on that end is to have resources/tools/crafting that don't require code knowledge.
+> So if I want to build say, a thing that scouts the surrounding nodes I would use... hm. [output] + [trace] + [identify] + [store data]?
+> If I want a loop I need [output (for the return)] + [output (for the loop bounce)] + [input (for the function)] + [input (for loop bounce].
