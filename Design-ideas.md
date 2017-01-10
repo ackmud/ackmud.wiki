@@ -10,4 +10,5 @@ Currently on deck to be hashed out/prototyped:
 * Editable/corruptible logs
 * Some form of currency
 * Some form of items/upgrades (for servers?)
-
+* Encryption of network traffic?
+* Servers with different sec levels?
