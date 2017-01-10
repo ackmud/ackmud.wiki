@@ -12,3 +12,5 @@ Currently on deck to be hashed out/prototyped:
 * Some form of items/upgrades (for servers?)
 * Encryption of network traffic?
 * Servers with different sec levels?
+* "Router" servers and "endpoint" servers
+* Endpoints can be either players or NPCs, indistinguishable
