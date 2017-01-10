@@ -21,7 +21,11 @@ Currently on deck to be hashed out/prototyped:
 * Could shut down parts of the network by DoSing certain connections between nodes? (or hogging resources, etc.)
 
 
-On Accessibility (Tess):
+## Accessibility
+Tess:
 > My suggestion on that end is to have resources/tools/crafting that don't require code knowledge.
 > So if I want to build say, a thing that scouts the surrounding nodes I would use... hm. [output] + [trace] + [identify] + [store data]?
 > If I want a loop I need [output (for the return)] + [output (for the loop bounce)] + [input (for the function)] + [input (for loop bounce].
+
+Aniketos:
+> Or tools are given in the form of code that can be examined/reverse-engineered if the user wants to understand more deeply or start coding
