@@ -41,6 +41,6 @@ Connection to 172.220.015.210 established on port 80.
 
 >> ack.mud { sh: "route" }
     146.036.154.126   sym.TERMINAL
-0)  172.220.015.037
-1)  172.220.015.210
+0)  172.220.015.037   halperyon.GATEWAY
+1)  172.220.015.210   halperyon.RTR_GHQ4
 ```
